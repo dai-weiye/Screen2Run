@@ -1,0 +1,3242 @@
+[
+  {
+    "arm": "ours",
+    "screen_id": "004D131C-C179-4D2A-8363-963223F76672",
+    "split": "Easy",
+    "block_match": 1.0000000000000002,
+    "text_similarity": 0.9545454545454546,
+    "position_similarity": 0.9928213824289406,
+    "color_similarity": 0.9517479289004691
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "004D131C-C179-4D2A-8363-963223F76672",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9629064384151593,
+    "color_similarity": 0.9498587213648637
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "004D131C-C179-4D2A-8363-963223F76672",
+    "split": "Easy",
+    "block_match": 1.0000000000000002,
+    "text_similarity": 0.9166666666666667,
+    "position_similarity": 0.9648175064599483,
+    "color_similarity": 0.9607655366716875
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1AD39482-86FE-4022-AAB6-3B8479D88A28",
+    "split": "Easy",
+    "block_match": 0.9127568827469542,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9977587400484597,
+    "color_similarity": 0.9644801517465352
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1AD39482-86FE-4022-AAB6-3B8479D88A28",
+    "split": "Easy",
+    "block_match": 0.9336653058201494,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9882578508352796,
+    "color_similarity": 0.9504323249352693
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1AD39482-86FE-4022-AAB6-3B8479D88A28",
+    "split": "Easy",
+    "block_match": 0.9209833481249927,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9840062446167097,
+    "color_similarity": 0.9767203226959931
+  },
+  {
+    "arm": "ours",
+    "screen_id": "222B43D3-72A8-41AF-81BE-BE9C88D60F7E",
+    "split": "Easy",
+    "block_match": 0.9318125550872298,
+    "text_similarity": 0.9545454545454546,
+    "position_similarity": 0.9895160422049957,
+    "color_similarity": 0.9517016161833327
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "222B43D3-72A8-41AF-81BE-BE9C88D60F7E",
+    "split": "Easy",
+    "block_match": 0.9444646055558782,
+    "text_similarity": 0.9545454545454546,
+    "position_similarity": 0.9383048018949183,
+    "color_similarity": 0.9503004131636518
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "222B43D3-72A8-41AF-81BE-BE9C88D60F7E",
+    "split": "Easy",
+    "block_match": 0.9270470679038354,
+    "text_similarity": 0.9545454545454546,
+    "position_similarity": 0.9852524763135229,
+    "color_similarity": 0.9673903973204181
+  },
+  {
+    "arm": "ours",
+    "screen_id": "165F0952-FA4E-4413-B4A9-BF124D2E8C77",
+    "split": "Easy",
+    "block_match": 0.9553339262773302,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9976970284237726,
+    "color_similarity": 0.9663922015282302
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "165F0952-FA4E-4413-B4A9-BF124D2E8C77",
+    "split": "Easy",
+    "block_match": 0.9710574361496919,
+    "text_similarity": 0.96,
+    "position_similarity": 0.9128133074935401,
+    "color_similarity": 0.9392450877445209
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "165F0952-FA4E-4413-B4A9-BF124D2E8C77",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9880952380952381,
+    "position_similarity": 0.979770949983268,
+    "color_similarity": 0.9583690209241129
+  },
+  {
+    "arm": "ours",
+    "screen_id": "15C8950D-13F7-4D78-A169-05996295AF2B",
+    "split": "Easy",
+    "block_match": 0.9577522745951335,
+    "text_similarity": 0.95,
+    "position_similarity": 0.9940743432385875,
+    "color_similarity": 0.9655954010353045
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "15C8950D-13F7-4D78-A169-05996295AF2B",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9746621985357451,
+    "color_similarity": 0.9137661251191832
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "15C8950D-13F7-4D78-A169-05996295AF2B",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9772727272727273,
+    "position_similarity": 0.9604395923677738,
+    "color_similarity": 0.9650107977496902
+  },
+  {
+    "arm": "ours",
+    "screen_id": "19F65903-CFA8-42B9-8E21-59F4C38EB1BB",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9968077088716624,
+    "color_similarity": 0.949115977338438
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "19F65903-CFA8-42B9-8E21-59F4C38EB1BB",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.977883649153029,
+    "color_similarity": 0.9416122190923911
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "19F65903-CFA8-42B9-8E21-59F4C38EB1BB",
+    "split": "Easy",
+    "block_match": 0.9999999999999998,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9822871805914443,
+    "color_similarity": 0.960863955381194
+  },
+  {
+    "arm": "ours",
+    "screen_id": "126F7E0C-01DE-47C4-B979-F7A4C83A87DC",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9967661159467289,
+    "color_similarity": 0.948627246230758
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "126F7E0C-01DE-47C4-B979-F7A4C83A87DC",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.8753929801894917,
+    "color_similarity": 0.9287611706427517
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "126F7E0C-01DE-47C4-B979-F7A4C83A87DC",
+    "split": "Easy",
+    "block_match": 1.0000000000000002,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9837242022524433,
+    "color_similarity": 0.9567259572055855
+  },
+  {
+    "arm": "ours",
+    "screen_id": "203134CC-F7D0-4FEE-A7FC-E4F252FC2E16",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9,
+    "position_similarity": 0.9965444954455496,
+    "color_similarity": 0.9576921020083881
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "203134CC-F7D0-4FEE-A7FC-E4F252FC2E16",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9444444444444444,
+    "position_similarity": 0.9601188643428102,
+    "color_similarity": 0.9655821118979012
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "203134CC-F7D0-4FEE-A7FC-E4F252FC2E16",
+    "split": "Easy",
+    "block_match": 0.855083104504601,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9856804478897503,
+    "color_similarity": 0.9575046071684705
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1BD49B50-4534-4AB2-8AC2-26F744D35C26",
+    "split": "Easy",
+    "block_match": 1.0000000000000002,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9966748395889705,
+    "color_similarity": 0.9533261267599245
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1BD49B50-4534-4AB2-8AC2-26F744D35C26",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9444444444444445,
+    "position_similarity": 0.9625793454340691,
+    "color_similarity": 0.939378268558718
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1BD49B50-4534-4AB2-8AC2-26F744D35C26",
+    "split": "Easy",
+    "block_match": 0.9999999999999998,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9717466982486362,
+    "color_similarity": 0.9418409033358924
+  },
+  {
+    "arm": "ours",
+    "screen_id": "0E78AA2C-ADB8-41ED-952C-33AEAD9BA927",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9970131579401303,
+    "color_similarity": 0.9569545664983794
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "0E78AA2C-ADB8-41ED-952C-33AEAD9BA927",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9814814814814815,
+    "position_similarity": 0.972066909386695,
+    "color_similarity": 0.9051830691145236
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "0E78AA2C-ADB8-41ED-952C-33AEAD9BA927",
+    "split": "Easy",
+    "block_match": 0.9820748443538574,
+    "text_similarity": 0.9814814814814815,
+    "position_similarity": 0.9843395653962198,
+    "color_similarity": 0.9242232017191366
+  },
+  {
+    "arm": "ours",
+    "screen_id": "21324895-2B3F-49DA-A102-D3249B51B0F5",
+    "split": "Easy",
+    "block_match": 0.9265242209930716,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9966290181338542,
+    "color_similarity": 0.9587186205259517
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "21324895-2B3F-49DA-A102-D3249B51B0F5",
+    "split": "Easy",
+    "block_match": 0.9999999999999998,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9789398655571769,
+    "color_similarity": 0.9208376360887925
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "21324895-2B3F-49DA-A102-D3249B51B0F5",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9226497747786597,
+    "color_similarity": 0.9411335991790188
+  },
+  {
+    "arm": "ours",
+    "screen_id": "05D74F86-6298-4949-994C-6A806BDDF5F8",
+    "split": "Easy",
+    "block_match": 0.921357726781258,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9983797314497616,
+    "color_similarity": 0.9549804139145749
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "05D74F86-6298-4949-994C-6A806BDDF5F8",
+    "split": "Easy",
+    "block_match": 0.9245138770641664,
+    "text_similarity": 0.9629629629629629,
+    "position_similarity": 0.984039128925657,
+    "color_similarity": 0.9721486703217598
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "05D74F86-6298-4949-994C-6A806BDDF5F8",
+    "split": "Easy",
+    "block_match": 0.8681298040491238,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9862726098191213,
+    "color_similarity": 0.9524361726302706
+  },
+  {
+    "arm": "ours",
+    "screen_id": "0652CBE0-8417-48A3-BA79-CE849EEBBABE",
+    "split": "Easy",
+    "block_match": 0.7549869144287136,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9898255813953488,
+    "color_similarity": 0.960177875121852
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "0652CBE0-8417-48A3-BA79-CE849EEBBABE",
+    "split": "Easy",
+    "block_match": 0.9258119024402679,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9832493209435722,
+    "color_similarity": 0.9508319071365681
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "0652CBE0-8417-48A3-BA79-CE849EEBBABE",
+    "split": "Easy",
+    "block_match": 0.9251806482283905,
+    "text_similarity": 0.9545454545454546,
+    "position_similarity": 0.9685292850990526,
+    "color_similarity": 0.9615474204664225
+  },
+  {
+    "arm": "ours",
+    "screen_id": "15ECB8BC-AFA1-408C-BA9F-0EA17680D4A2",
+    "split": "Easy",
+    "block_match": 0.957958362390136,
+    "text_similarity": 1.0,
+    "position_similarity": 0.996413730545407,
+    "color_similarity": 0.9552251359334272
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "15ECB8BC-AFA1-408C-BA9F-0EA17680D4A2",
+    "split": "Easy",
+    "block_match": 0.9805961336758602,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9640632537684469,
+    "color_similarity": 0.9392471074245773
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "15ECB8BC-AFA1-408C-BA9F-0EA17680D4A2",
+    "split": "Easy",
+    "block_match": 0.9563309732843471,
+    "text_similarity": 0.9861111111111112,
+    "position_similarity": 0.9547666771313804,
+    "color_similarity": 0.9553486745810322
+  },
+  {
+    "arm": "ours",
+    "screen_id": "0B6A8CB3-E640-4B5E-8121-61B15CA9038A",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9434974747474747,
+    "position_similarity": 0.9886084043726404,
+    "color_similarity": 0.9570398309050633
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "0B6A8CB3-E640-4B5E-8121-61B15CA9038A",
+    "split": "Easy",
+    "block_match": 0.9876741018382494,
+    "text_similarity": 0.9747474747474747,
+    "position_similarity": 0.937729604696874,
+    "color_similarity": 0.9328382056203356
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "0B6A8CB3-E640-4B5E-8121-61B15CA9038A",
+    "split": "Easy",
+    "block_match": 0.9567895004328743,
+    "text_similarity": 0.987012987012987,
+    "position_similarity": 0.9781077263429703,
+    "color_similarity": 0.9463766820699944
+  },
+  {
+    "arm": "ours",
+    "screen_id": "237577BC-23EE-4FA6-A221-27FEE832F944",
+    "split": "Easy",
+    "block_match": 0.9672056049590765,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9965493600520858,
+    "color_similarity": 0.9587230362493478
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "237577BC-23EE-4FA6-A221-27FEE832F944",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9694570054550676,
+    "color_similarity": 0.9088539317187587
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "237577BC-23EE-4FA6-A221-27FEE832F944",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9629870392315603,
+    "color_similarity": 0.9426847472908854
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1E3C959C-315D-416D-975A-F3E9FBBCAA41",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9800000000000001,
+    "position_similarity": 0.9939428626627063,
+    "color_similarity": 0.9602261942864917
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1E3C959C-315D-416D-975A-F3E9FBBCAA41",
+    "split": "Easy",
+    "block_match": 0.9787304728856567,
+    "text_similarity": 0.9814814814814815,
+    "position_similarity": 0.9782304852573392,
+    "color_similarity": 0.9125478600210306
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1E3C959C-315D-416D-975A-F3E9FBBCAA41",
+    "split": "Easy",
+    "block_match": 0.9750227303686032,
+    "text_similarity": 1.0,
+    "position_similarity": 0.98051567081307,
+    "color_similarity": 0.9172495718545185
+  },
+  {
+    "arm": "ours",
+    "screen_id": "119BC601-576E-4C2D-AED0-AFFD723A619A",
+    "split": "Easy",
+    "block_match": 0.9626459121083731,
+    "text_similarity": 0.9848484848484849,
+    "position_similarity": 0.9112600488084984,
+    "color_similarity": 0.9741518186278116
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "119BC601-576E-4C2D-AED0-AFFD723A619A",
+    "split": "Easy",
+    "block_match": 0.9248557865872322,
+    "text_similarity": 0.9636363636363636,
+    "position_similarity": 0.9451927462283907,
+    "color_similarity": 0.934964964815182
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "119BC601-576E-4C2D-AED0-AFFD723A619A",
+    "split": "Easy",
+    "block_match": 0.913196704183247,
+    "text_similarity": 0.9636363636363636,
+    "position_similarity": 0.9646402107777352,
+    "color_similarity": 0.9477353307264902
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1D793362-3C87-4C85-9CCA-01362BBEE842",
+    "split": "Easy",
+    "block_match": 0.9291032218312597,
+    "text_similarity": 0.9583333333333333,
+    "position_similarity": 0.9950628499138673,
+    "color_similarity": 0.9611976418663629
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1D793362-3C87-4C85-9CCA-01362BBEE842",
+    "split": "Easy",
+    "block_match": 0.9092015655192243,
+    "text_similarity": 0.987012987012987,
+    "position_similarity": 0.9341594830595669,
+    "color_similarity": 0.9026732571382938
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1D793362-3C87-4C85-9CCA-01362BBEE842",
+    "split": "Easy",
+    "block_match": 0.9009148557087846,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9666951212009351,
+    "color_similarity": 0.9546357626757189
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1FDC1C09-6898-446B-9747-85327F5EABF4",
+    "split": "Easy",
+    "block_match": 0.9172916164444318,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9974523802131154,
+    "color_similarity": 0.9670583364496703
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1FDC1C09-6898-446B-9747-85327F5EABF4",
+    "split": "Easy",
+    "block_match": 0.9380037271251326,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9703543953906194,
+    "color_similarity": 0.9534058418685798
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1FDC1C09-6898-446B-9747-85327F5EABF4",
+    "split": "Easy",
+    "block_match": 0.9426312402588917,
+    "text_similarity": 0.9904761904761905,
+    "position_similarity": 0.8390608882472066,
+    "color_similarity": 0.9493804493137098
+  },
+  {
+    "arm": "ours",
+    "screen_id": "030AF343-9F8D-47E6-941B-BD8573EB6968",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9898989898989901,
+    "position_similarity": 0.994704544969584,
+    "color_similarity": 0.9586065496861733
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "030AF343-9F8D-47E6-941B-BD8573EB6968",
+    "split": "Easy",
+    "block_match": 0.9732329152810084,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9598349200383745,
+    "color_similarity": 0.9267893832761972
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "030AF343-9F8D-47E6-941B-BD8573EB6968",
+    "split": "Easy",
+    "block_match": 0.9241216615168241,
+    "text_similarity": 0.9761904761904763,
+    "position_similarity": 0.9694921250153808,
+    "color_similarity": 0.9366550549577545
+  },
+  {
+    "arm": "ours",
+    "screen_id": "0981C53E-4E02-4A4A-9F26-06695DC8D567",
+    "split": "Easy",
+    "block_match": 0.9175051029447983,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9756284991386736,
+    "color_similarity": 0.9504121048463591
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "0981C53E-4E02-4A4A-9F26-06695DC8D567",
+    "split": "Easy",
+    "block_match": 0.9035352775492383,
+    "text_similarity": 1.0,
+    "position_similarity": 0.951725346327403,
+    "color_similarity": 0.9859302850695708
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "0981C53E-4E02-4A4A-9F26-06695DC8D567",
+    "split": "Easy",
+    "block_match": 0.9152863492665323,
+    "text_similarity": 1.0,
+    "position_similarity": 0.966905504353206,
+    "color_similarity": 0.95642898615808
+  },
+  {
+    "arm": "ours",
+    "screen_id": "0833A64F-37EC-4CD7-BA34-E2B5D8AD1DD5",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9841269841269842,
+    "position_similarity": 0.9976060016365694,
+    "color_similarity": 0.9487338187766327
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "0833A64F-37EC-4CD7-BA34-E2B5D8AD1DD5",
+    "split": "Easy",
+    "block_match": 0.968648356309706,
+    "text_similarity": 0.9666666666666667,
+    "position_similarity": 0.9516966336491531,
+    "color_similarity": 0.9447135825169855
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "0833A64F-37EC-4CD7-BA34-E2B5D8AD1DD5",
+    "split": "Easy",
+    "block_match": 0.9581131264589375,
+    "text_similarity": 0.9666666666666667,
+    "position_similarity": 0.9638054478897503,
+    "color_similarity": 0.9601752948252354
+  },
+  {
+    "arm": "ours",
+    "screen_id": "056C8513-CFCC-4D26-A79F-2B92C5078A2E",
+    "split": "Easy",
+    "block_match": 0.9722622914436903,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9972258458210334,
+    "color_similarity": 0.9578597777454082
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "056C8513-CFCC-4D26-A79F-2B92C5078A2E",
+    "split": "Easy",
+    "block_match": 0.9895945580289708,
+    "text_similarity": 1.0,
+    "position_similarity": 0.880980289251589,
+    "color_similarity": 0.9070144481460791
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "056C8513-CFCC-4D26-A79F-2B92C5078A2E",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9696969696969697,
+    "position_similarity": 0.8883738874533448,
+    "color_similarity": 0.9608028993940545
+  },
+  {
+    "arm": "ours",
+    "screen_id": "040D8A53-5022-4745-BBD3-FA5F17F87828",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.997377026855503,
+    "color_similarity": 0.9600559012341023
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "040D8A53-5022-4745-BBD3-FA5F17F87828",
+    "split": "Easy",
+    "block_match": 0.9176637475426788,
+    "text_similarity": 0.9629629629629629,
+    "position_similarity": 0.9702477669527405,
+    "color_similarity": 0.8994408098613519
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "040D8A53-5022-4745-BBD3-FA5F17F87828",
+    "split": "Easy",
+    "block_match": 0.9314786616300729,
+    "text_similarity": 0.9904761904761905,
+    "position_similarity": 0.8784539190353143,
+    "color_similarity": 0.945569309912098
+  },
+  {
+    "arm": "ours",
+    "screen_id": "0EC614C9-481A-464E-AB61-59A99BB45C9F",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9948367589099563,
+    "color_similarity": 0.9609251696994
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "0EC614C9-481A-464E-AB61-59A99BB45C9F",
+    "split": "Easy",
+    "block_match": 0.8813389567185466,
+    "text_similarity": 0.9398148148148149,
+    "position_similarity": 0.9744843337388889,
+    "color_similarity": 0.9036800496384217
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "0EC614C9-481A-464E-AB61-59A99BB45C9F",
+    "split": "Easy",
+    "block_match": 0.9414015880894546,
+    "text_similarity": 0.9904761904761905,
+    "position_similarity": 0.9030717054263567,
+    "color_similarity": 0.9048602430001175
+  },
+  {
+    "arm": "ours",
+    "screen_id": "18B90FF1-BEF6-4897-8593-99FD93A340FA",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9757575757575757,
+    "position_similarity": 0.9951742402397379,
+    "color_similarity": 0.9515205990493584
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "18B90FF1-BEF6-4897-8593-99FD93A340FA",
+    "split": "Easy",
+    "block_match": 0.9808221622350377,
+    "text_similarity": 0.9636363636363636,
+    "position_similarity": 0.9617664834139513,
+    "color_similarity": 0.9105611558416211
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "18B90FF1-BEF6-4897-8593-99FD93A340FA",
+    "split": "Easy",
+    "block_match": 0.9789652574534848,
+    "text_similarity": 0.9636363636363636,
+    "position_similarity": 0.9794430243639652,
+    "color_similarity": 0.9240399122722027
+  },
+  {
+    "arm": "ours",
+    "screen_id": "07B099AB-33BF-4C66-9440-C86C1503998A",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.92991452991453,
+    "position_similarity": 0.9915051430795292,
+    "color_similarity": 0.9478491786547492
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "07B099AB-33BF-4C66-9440-C86C1503998A",
+    "split": "Easy",
+    "block_match": 0.9792521306831261,
+    "text_similarity": 0.9694444444444446,
+    "position_similarity": 0.9445166277306482,
+    "color_similarity": 0.933510026476811
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "07B099AB-33BF-4C66-9440-C86C1503998A",
+    "split": "Easy",
+    "block_match": 0.9785753735148623,
+    "text_similarity": 0.940740740740741,
+    "position_similarity": 0.976239053976457,
+    "color_similarity": 0.9398534906380861
+  },
+  {
+    "arm": "ours",
+    "screen_id": "05C98869-D8EC-4ACC-B522-87EB3B7C9935",
+    "split": "Easy",
+    "block_match": 0.9999999999999999,
+    "text_similarity": 0.9818181818181818,
+    "position_similarity": 0.9926388615771359,
+    "color_similarity": 0.9566581948349345
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "05C98869-D8EC-4ACC-B522-87EB3B7C9935",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9570336554107746,
+    "color_similarity": 0.9168166132751117
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "05C98869-D8EC-4ACC-B522-87EB3B7C9935",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9891883981973095,
+    "color_similarity": 0.9167351527358287
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1911F790-5415-43FA-BD77-2CA401314C5D",
+    "split": "Easy",
+    "block_match": 0.9999999999999999,
+    "text_similarity": 0.9888888888888889,
+    "position_similarity": 0.9941077264661811,
+    "color_similarity": 0.9528712716286784
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1911F790-5415-43FA-BD77-2CA401314C5D",
+    "split": "Easy",
+    "block_match": 0.9828931716344266,
+    "text_similarity": 0.965432098765432,
+    "position_similarity": 0.9421450679573914,
+    "color_similarity": 0.9100170786112872
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1911F790-5415-43FA-BD77-2CA401314C5D",
+    "split": "Easy",
+    "block_match": 0.9799505664751152,
+    "text_similarity": 0.975,
+    "position_similarity": 0.9835298234280792,
+    "color_similarity": 0.9282707243890602
+  },
+  {
+    "arm": "ours",
+    "screen_id": "06CCC7C8-5B5B-4F95-A959-C426CFF99442",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9888888888888889,
+    "position_similarity": 0.9970830293103983,
+    "color_similarity": 0.9500660852747231
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "06CCC7C8-5B5B-4F95-A959-C426CFF99442",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.959976732542615,
+    "color_similarity": 0.8878323309303019
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "06CCC7C8-5B5B-4F95-A959-C426CFF99442",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.990909090909091,
+    "position_similarity": 0.9704037467700258,
+    "color_similarity": 0.9288623869597258
+  },
+  {
+    "arm": "ours",
+    "screen_id": "217D7F4A-C1CD-4674-86E1-291DCD537F00",
+    "split": "Easy",
+    "block_match": 0.9762969862976134,
+    "text_similarity": 0.9831649831649831,
+    "position_similarity": 0.9955351410982659,
+    "color_similarity": 0.9510524896906021
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "217D7F4A-C1CD-4674-86E1-291DCD537F00",
+    "split": "Easy",
+    "block_match": 0.9501475007887002,
+    "text_similarity": 0.9818181818181819,
+    "position_similarity": 0.9633186024975854,
+    "color_similarity": 0.908208281126297
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "217D7F4A-C1CD-4674-86E1-291DCD537F00",
+    "split": "Easy",
+    "block_match": 0.9770391936585963,
+    "text_similarity": 0.9833333333333334,
+    "position_similarity": 0.9772608866803741,
+    "color_similarity": 0.9526493544436397
+  },
+  {
+    "arm": "ours",
+    "screen_id": "180C085D-A6AF-40E4-A947-5B7411F0315C",
+    "split": "Easy",
+    "block_match": 0.9799269083339642,
+    "text_similarity": 0.9818181818181818,
+    "position_similarity": 0.9948793165506924,
+    "color_similarity": 0.9570507487437846
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "180C085D-A6AF-40E4-A947-5B7411F0315C",
+    "split": "Easy",
+    "block_match": 0.9619978618302365,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9641396115802343,
+    "color_similarity": 0.9105570803040423
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "180C085D-A6AF-40E4-A947-5B7411F0315C",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9465460594027754,
+    "color_similarity": 0.9229361482695296
+  },
+  {
+    "arm": "ours",
+    "screen_id": "168D05E9-4BBF-4C73-BF98-D326EC847252",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9847425301970758,
+    "position_similarity": 0.9954844524774974,
+    "color_similarity": 0.9533460758076131
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "168D05E9-4BBF-4C73-BF98-D326EC847252",
+    "split": "Easy",
+    "block_match": 0.9788901629760209,
+    "text_similarity": 0.990909090909091,
+    "position_similarity": 0.9477651712475664,
+    "color_similarity": 0.9103105701627385
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "168D05E9-4BBF-4C73-BF98-D326EC847252",
+    "split": "Easy",
+    "block_match": 0.9809213272310374,
+    "text_similarity": 0.9903846153846154,
+    "position_similarity": 0.8974799472437553,
+    "color_similarity": 0.9496679718234813
+  },
+  {
+    "arm": "ours",
+    "screen_id": "0C6D78EC-66F4-4FE0-A6EB-F09AC2C88321",
+    "split": "Easy",
+    "block_match": 0.9801564618850989,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9951650674437388,
+    "color_similarity": 0.9493096900244937
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "0C6D78EC-66F4-4FE0-A6EB-F09AC2C88321",
+    "split": "Easy",
+    "block_match": 0.899107921352744,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9294058385628153,
+    "color_similarity": 0.9057045973980077
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "0C6D78EC-66F4-4FE0-A6EB-F09AC2C88321",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9876543209876544,
+    "position_similarity": 0.972094817685903,
+    "color_similarity": 0.9230830794170163
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1A952708-586A-4627-8C1E-5BC1FC848708",
+    "split": "Easy",
+    "block_match": 0.9782529114605332,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9983548615286282,
+    "color_similarity": 0.9585950745813211
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1A952708-586A-4627-8C1E-5BC1FC848708",
+    "split": "Easy",
+    "block_match": 0.9803072812791269,
+    "text_similarity": 0.9888888888888889,
+    "position_similarity": 0.9721032852876472,
+    "color_similarity": 0.9634628853427942
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1A952708-586A-4627-8C1E-5BC1FC848708",
+    "split": "Easy",
+    "block_match": 0.9798511468446794,
+    "text_similarity": 0.9262626262626263,
+    "position_similarity": 0.9750704391672388,
+    "color_similarity": 0.9479432726957457
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1FFC0031-67D0-41E7-BB02-E7BA9DA90DA4",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9935253915407686,
+    "color_similarity": 0.9474234407866929
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1FFC0031-67D0-41E7-BB02-E7BA9DA90DA4",
+    "split": "Easy",
+    "block_match": 0.98099968256299,
+    "text_similarity": 0.975,
+    "position_similarity": 0.9452826522069622,
+    "color_similarity": 0.9283081287625178
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1FFC0031-67D0-41E7-BB02-E7BA9DA90DA4",
+    "split": "Easy",
+    "block_match": 0.9757232817387043,
+    "text_similarity": 0.9909090909090909,
+    "position_similarity": 0.9523401162790697,
+    "color_similarity": 0.9522931841041627
+  },
+  {
+    "arm": "ours",
+    "screen_id": "13BD2DCC-7FEF-4F4C-A94D-954C6268B7F4",
+    "split": "Easy",
+    "block_match": 0.9810367370752456,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9891302427305697,
+    "color_similarity": 0.9589585121210504
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "13BD2DCC-7FEF-4F4C-A94D-954C6268B7F4",
+    "split": "Easy",
+    "block_match": 1.0000000000000002,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9614055395949505,
+    "color_similarity": 0.9080609810638189
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "13BD2DCC-7FEF-4F4C-A94D-954C6268B7F4",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9522485113417565,
+    "color_similarity": 0.9297693830730424
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1A377F98-CF5A-4D55-B8BC-F29B6C564F83",
+    "split": "Easy",
+    "block_match": 0.9836304606268261,
+    "text_similarity": 0.9946524064171124,
+    "position_similarity": 0.9962303379899616,
+    "color_similarity": 0.9504925846586775
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1A377F98-CF5A-4D55-B8BC-F29B6C564F83",
+    "split": "Easy",
+    "block_match": 0.9852862547018417,
+    "text_similarity": 0.975,
+    "position_similarity": 0.9517196634164242,
+    "color_similarity": 0.9306923039956436
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1A377F98-CF5A-4D55-B8BC-F29B6C564F83",
+    "split": "Easy",
+    "block_match": 0.9839976087537715,
+    "text_similarity": 0.9875,
+    "position_similarity": 0.9701588278162154,
+    "color_similarity": 0.9359109702880747
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1C365ED3-E763-4D72-9813-7547E5A711DF",
+    "split": "Easy",
+    "block_match": 1.0000000000000002,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9976513405961287,
+    "color_similarity": 0.9610424629424895
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1C365ED3-E763-4D72-9813-7547E5A711DF",
+    "split": "Easy",
+    "block_match": 0.9819812017867868,
+    "text_similarity": 0.9943181818181819,
+    "position_similarity": 0.936290973379378,
+    "color_similarity": 0.9183077627417491
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1C365ED3-E763-4D72-9813-7547E5A711DF",
+    "split": "Easy",
+    "block_match": 0.9444530200783327,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9628764714326732,
+    "color_similarity": 0.9310319370133993
+  },
+  {
+    "arm": "ours",
+    "screen_id": "060FE3EB-4485-4C15-95ED-625E5C6B604F",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9818181818181818,
+    "position_similarity": 0.9957102925383428,
+    "color_similarity": 0.9599510569784939
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "060FE3EB-4485-4C15-95ED-625E5C6B604F",
+    "split": "Easy",
+    "block_match": 0.9559575770557485,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9690790953295999,
+    "color_similarity": 0.8833579604731424
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "060FE3EB-4485-4C15-95ED-625E5C6B604F",
+    "split": "Easy",
+    "block_match": 0.9147725432322563,
+    "text_similarity": 0.9743589743589743,
+    "position_similarity": 0.9644627005268713,
+    "color_similarity": 0.9305429362674398
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1B7F2FC2-5E0F-4B2C-857D-D2596D738B1B",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.997554581460322,
+    "color_similarity": 0.9642608683534298
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1B7F2FC2-5E0F-4B2C-857D-D2596D738B1B",
+    "split": "Easy",
+    "block_match": 0.9733934694541452,
+    "text_similarity": 0.9604938271604938,
+    "position_similarity": 0.9245717313485644,
+    "color_similarity": 0.8959498735350933
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1B7F2FC2-5E0F-4B2C-857D-D2596D738B1B",
+    "split": "Easy",
+    "block_match": 0.9390356958905226,
+    "text_similarity": 0.9657754010695188,
+    "position_similarity": 0.9572079090033947,
+    "color_similarity": 0.9222603321550833
+  },
+  {
+    "arm": "ours",
+    "screen_id": "1998FB6B-8EB1-4C96-828B-FC37C5D9A46C",
+    "split": "Easy",
+    "block_match": 0.9999999999999999,
+    "text_similarity": 0.9935064935064934,
+    "position_similarity": 0.9952824357664535,
+    "color_similarity": 0.9622208713764824
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "1998FB6B-8EB1-4C96-828B-FC37C5D9A46C",
+    "split": "Easy",
+    "block_match": 0.9332494937258136,
+    "text_similarity": 0.9834710743801653,
+    "position_similarity": 0.9579142566984884,
+    "color_similarity": 0.9039560767789726
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "1998FB6B-8EB1-4C96-828B-FC37C5D9A46C",
+    "split": "Easy",
+    "block_match": 0.9798884046365139,
+    "text_similarity": 0.9757575757575757,
+    "position_similarity": 0.962691106804479,
+    "color_similarity": 0.9297232404633093
+  },
+  {
+    "arm": "ours",
+    "screen_id": "19C467CF-BDA9-4DAF-9744-EC2C4D8806A3",
+    "split": "Easy",
+    "block_match": 0.9848401096279308,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9971665538619394,
+    "color_similarity": 0.9562835787171939
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "19C467CF-BDA9-4DAF-9744-EC2C4D8806A3",
+    "split": "Easy",
+    "block_match": 0.90276859193273,
+    "text_similarity": 1.0,
+    "position_similarity": 0.945577361442119,
+    "color_similarity": 0.9243770705498093
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "19C467CF-BDA9-4DAF-9744-EC2C4D8806A3",
+    "split": "Easy",
+    "block_match": 0.9882365429662074,
+    "text_similarity": 0.9823129251700681,
+    "position_similarity": 0.9552716052189185,
+    "color_similarity": 0.9271324895244817
+  },
+  {
+    "arm": "ours",
+    "screen_id": "039ED2AD-49BB-46DC-8779-B1399D3ACB93",
+    "split": "Easy",
+    "block_match": 0.9453931483553374,
+    "text_similarity": 0.9930069930069929,
+    "position_similarity": 0.9954937111316158,
+    "color_similarity": 0.9508744723072751
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "039ED2AD-49BB-46DC-8779-B1399D3ACB93",
+    "split": "Easy",
+    "block_match": 0.9458293957616751,
+    "text_similarity": 0.9224941724941726,
+    "position_similarity": 0.9633630502898053,
+    "color_similarity": 0.91748175252196
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "039ED2AD-49BB-46DC-8779-B1399D3ACB93",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9611529351354934,
+    "color_similarity": 0.9173239749264099
+  },
+  {
+    "arm": "ours",
+    "screen_id": "130F223C-F28D-41F1-AB95-AC863AE7B89E",
+    "split": "Easy",
+    "block_match": 0.9999999999999999,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9958994659581999,
+    "color_similarity": 0.9558611279871294
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "130F223C-F28D-41F1-AB95-AC863AE7B89E",
+    "split": "Easy",
+    "block_match": 0.9796153037380594,
+    "text_similarity": 0.9193948412698413,
+    "position_similarity": 0.9219290561582828,
+    "color_similarity": 0.8877560439470195
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "130F223C-F28D-41F1-AB95-AC863AE7B89E",
+    "split": "Easy",
+    "block_match": 0.9812503657514655,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9617173275727574,
+    "color_similarity": 0.921786915668016
+  },
+  {
+    "arm": "ours",
+    "screen_id": "0F3EA574-E076-4990-9889-3626D9D30DAB",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9976509174700634,
+    "color_similarity": 0.9526958042695379
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "0F3EA574-E076-4990-9889-3626D9D30DAB",
+    "split": "Easy",
+    "block_match": 0.9835333472967899,
+    "text_similarity": 0.9866666666666667,
+    "position_similarity": 0.9788495077367969,
+    "color_similarity": 0.9208999458779652
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "0F3EA574-E076-4990-9889-3626D9D30DAB",
+    "split": "Easy",
+    "block_match": 0.9858171248158407,
+    "text_similarity": 0.9777777777777777,
+    "position_similarity": 0.9507382798080471,
+    "color_similarity": 0.9296519529509856
+  },
+  {
+    "arm": "ours",
+    "screen_id": "14ADE55F-AC49-4861-9C6A-376299B88577",
+    "split": "Easy",
+    "block_match": 0.9769246677530141,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9916048696328573,
+    "color_similarity": 0.9561331239362039
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "14ADE55F-AC49-4861-9C6A-376299B88577",
+    "split": "Easy",
+    "block_match": 0.9112162053171023,
+    "text_similarity": 0.9800000000000001,
+    "position_similarity": 0.9551643376928641,
+    "color_similarity": 0.9284993277654637
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "14ADE55F-AC49-4861-9C6A-376299B88577",
+    "split": "Easy",
+    "block_match": 0.9780858617923316,
+    "text_similarity": 0.9833333333333334,
+    "position_similarity": 0.8793062333182688,
+    "color_similarity": 0.9553416658324818
+  },
+  {
+    "arm": "ours",
+    "screen_id": "134C3C02-3D72-41BD-8DE9-BBC527EE46B3",
+    "split": "Easy",
+    "block_match": 0.980938992629493,
+    "text_similarity": 0.9833333333333334,
+    "position_similarity": 0.9979336131302644,
+    "color_similarity": 0.9540447746467074
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "134C3C02-3D72-41BD-8DE9-BBC527EE46B3",
+    "split": "Easy",
+    "block_match": 0.9636877561136794,
+    "text_similarity": 0.9625,
+    "position_similarity": 0.9533072424635852,
+    "color_similarity": 0.9108315710077429
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "134C3C02-3D72-41BD-8DE9-BBC527EE46B3",
+    "split": "Easy",
+    "block_match": 0.986481871429577,
+    "text_similarity": 0.9590909090909091,
+    "position_similarity": 0.9466574243171721,
+    "color_similarity": 0.9227450449576927
+  },
+  {
+    "arm": "ours",
+    "screen_id": "0A7796B7-DC53-402C-B496-75AC4CD93F23",
+    "split": "Easy",
+    "block_match": 1.0,
+    "text_similarity": 0.9717171717171718,
+    "position_similarity": 0.9926939560911343,
+    "color_similarity": 0.9477415571200999
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "0A7796B7-DC53-402C-B496-75AC4CD93F23",
+    "split": "Easy",
+    "block_match": 0.9353301173478568,
+    "text_similarity": 0.9615384615384616,
+    "position_similarity": 0.9465111983273796,
+    "color_similarity": 0.9140119220498418
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "0A7796B7-DC53-402C-B496-75AC4CD93F23",
+    "split": "Easy",
+    "block_match": 0.948387961088293,
+    "text_similarity": 0.967032967032967,
+    "position_similarity": 0.9428679685947127,
+    "color_similarity": 0.9391629978654953
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0101",
+    "split": "Real",
+    "block_match": 0.8348628138621207,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9964285714285713,
+    "color_similarity": 0.9797541610447809
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0101",
+    "split": "Real",
+    "block_match": 0.8368137654947729,
+    "text_similarity": 0.9235627530364372,
+    "position_similarity": 0.9673425925925926,
+    "color_similarity": 0.9182739983824391
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0101",
+    "split": "Real",
+    "block_match": 0.9381043070158405,
+    "text_similarity": 1.0,
+    "position_similarity": 0.7245567129629629,
+    "color_similarity": 0.9486410070737294
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0237",
+    "split": "Real",
+    "block_match": 0.9877830205237028,
+    "text_similarity": 0.9642857142857143,
+    "position_similarity": 0.9943113425925926,
+    "color_similarity": 0.9968304047008578
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0237",
+    "split": "Real",
+    "block_match": 0.7418935656516676,
+    "text_similarity": 0.9655172413793104,
+    "position_similarity": 0.9886728395061728,
+    "color_similarity": 0.6725090120281664
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0237",
+    "split": "Real",
+    "block_match": 0.20208066658208093,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9238734567901234,
+    "color_similarity": 0.8080894570673985
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0234",
+    "split": "Real",
+    "block_match": 0.5648004945978947,
+    "text_similarity": 1.0,
+    "position_similarity": 0.99625,
+    "color_similarity": 0.9855648284029043
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0234",
+    "split": "Real",
+    "block_match": 0.6479816765832647,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9231944444444444,
+    "color_similarity": 0.9689707198422519
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0234",
+    "split": "Real",
+    "block_match": 0.9576523621399547,
+    "text_similarity": 0.6666666666666666,
+    "position_similarity": 0.79140625,
+    "color_similarity": 0.9181532385351209
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0207",
+    "split": "Real",
+    "block_match": 0.9623362610453805,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9939409722222222,
+    "color_similarity": 0.9773179336907448
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0207",
+    "split": "Real",
+    "block_match": 0.9592348112859007,
+    "text_similarity": 0.995,
+    "position_similarity": 0.8643344907407406,
+    "color_similarity": 0.9661991754219008
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0207",
+    "split": "Real",
+    "block_match": 0.9234165206449709,
+    "text_similarity": 0.9523809523809523,
+    "position_similarity": 0.8951091269841269,
+    "color_similarity": 0.9743124354482428
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0002",
+    "split": "Real",
+    "block_match": 0.943166247418042,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9984386574074074,
+    "color_similarity": 0.9916619710308943
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0002",
+    "split": "Real",
+    "block_match": 0.9756429268329585,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9521944444444446,
+    "color_similarity": 0.9729895110829583
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0002",
+    "split": "Real",
+    "block_match": 0.7205151628717855,
+    "text_similarity": 0.8888888888888888,
+    "position_similarity": 0.7993827160493826,
+    "color_similarity": 0.8657648014360518
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0153",
+    "split": "Real",
+    "block_match": 0.9040573793339158,
+    "text_similarity": 0.9794104241105465,
+    "position_similarity": 0.9901346247563353,
+    "color_similarity": 0.878653315061272
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0153",
+    "split": "Real",
+    "block_match": 0.7126405372481669,
+    "text_similarity": 0.9218798449612403,
+    "position_similarity": 0.8649363425925926,
+    "color_similarity": 0.7775710426894967
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0153",
+    "split": "Real",
+    "block_match": 0.9352997643043988,
+    "text_similarity": 0.9062210211995723,
+    "position_similarity": 0.844085005144033,
+    "color_similarity": 0.6860400957212911
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0100",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.998179012345679,
+    "color_similarity": 0.9954779923458168
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0100",
+    "split": "Real",
+    "block_match": 0.6625804210459831,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9012731481481481,
+    "color_similarity": 0.9136550720978797
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0100",
+    "split": "Real",
+    "block_match": 0.9093381686310065,
+    "text_similarity": 0.8931216931216931,
+    "position_similarity": 0.9662422839506174,
+    "color_similarity": 0.9414270684421174
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0169",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9788425925925925,
+    "color_similarity": 0.9843334073037255
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0169",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.8600491898148148,
+    "color_similarity": 0.8894230994431322
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0169",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9453790509259259,
+    "color_similarity": 0.9652624919769356
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0204",
+    "split": "Real",
+    "block_match": 0.7894796585688503,
+    "text_similarity": 0.8339181286549706,
+    "position_similarity": 0.9594386574074074,
+    "color_similarity": 0.8787597402711839
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0204",
+    "split": "Real",
+    "block_match": 0.33956756446871367,
+    "text_similarity": 0.6666666666666666,
+    "position_similarity": 0.7211747685185186,
+    "color_similarity": 0.6375413829410107
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0204",
+    "split": "Real",
+    "block_match": 0.48041385495342853,
+    "text_similarity": 0.8888888888888888,
+    "position_similarity": 0.7004571759259259,
+    "color_similarity": 0.7382230043745862
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0225",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9983121141975309,
+    "color_similarity": 0.9673500294787066
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0225",
+    "split": "Real",
+    "block_match": 0.9204404517768051,
+    "text_similarity": 0.9123792627636508,
+    "position_similarity": 0.9321855709876544,
+    "color_similarity": 0.969078848782773
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0225",
+    "split": "Real",
+    "block_match": 0.9190983223878739,
+    "text_similarity": 0.8982982982982982,
+    "position_similarity": 0.9515721450617285,
+    "color_similarity": 0.9317893551802608
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0246",
+    "split": "Real",
+    "block_match": 0.7582304308187288,
+    "text_similarity": 0.9790209790209791,
+    "position_similarity": 0.9981707702020202,
+    "color_similarity": 0.9709489615929029
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0246",
+    "split": "Real",
+    "block_match": 0.6346134514374676,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9852472643097642,
+    "color_similarity": 0.9042545148049331
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0246",
+    "split": "Real",
+    "block_match": 0.11857630696541491,
+    "text_similarity": 0.96301775147929,
+    "position_similarity": 0.9814703525641026,
+    "color_similarity": 0.9135251575775556
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0138",
+    "split": "Real",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0138",
+    "split": "Real",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0138",
+    "split": "Real",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0247",
+    "split": "Real",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0247",
+    "split": "Real",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0247",
+    "split": "Real",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0233",
+    "split": "Real",
+    "block_match": 0.9745577236101433,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9888888888888889,
+    "color_similarity": 0.9949057556811896
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0233",
+    "split": "Real",
+    "block_match": 0.7057893394542208,
+    "text_similarity": 1.0,
+    "position_similarity": 0.8993364197530864,
+    "color_similarity": 0.9801536051112718
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0233",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9,
+    "position_similarity": 0.9289085648148149,
+    "color_similarity": 0.9630698638982382
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0013",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9334770114942529,
+    "position_similarity": 0.9520732060185185,
+    "color_similarity": 0.9471873560639309
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0013",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9125048581422464,
+    "position_similarity": 0.9069950810185186,
+    "color_similarity": 0.9751502991258437
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0013",
+    "split": "Real",
+    "block_match": 0.9568040539233242,
+    "text_similarity": 0.9953271028037383,
+    "position_similarity": 0.9777488425925925,
+    "color_similarity": 0.9902548755174458
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0024",
+    "split": "Real",
+    "block_match": 0.9019331163902826,
+    "text_similarity": 0.8585517047055509,
+    "position_similarity": 0.987553863960114,
+    "color_similarity": 0.918823517099008
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0024",
+    "split": "Real",
+    "block_match": 0.6684784393762127,
+    "text_similarity": 0.875,
+    "position_similarity": 0.961333912037037,
+    "color_similarity": 0.9298853486250107
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0024",
+    "split": "Real",
+    "block_match": 0.7230499728339344,
+    "text_similarity": 0.7687590187590188,
+    "position_similarity": 0.9565856481481481,
+    "color_similarity": 0.8628226407750371
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0221",
+    "split": "Real",
+    "block_match": 0.96815212541123,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9961360398860399,
+    "color_similarity": 0.9809946148416571
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0221",
+    "split": "Real",
+    "block_match": 0.6816801464239514,
+    "text_similarity": 0.9666666666666666,
+    "position_similarity": 0.8719646990740741,
+    "color_similarity": 0.7634714869245954
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0221",
+    "split": "Real",
+    "block_match": 0.9625734560940131,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9305303030303033,
+    "color_similarity": 0.9804596466717846
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0182",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9849723286504897,
+    "position_similarity": 0.9970925925925925,
+    "color_similarity": 0.9614575890521732
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0182",
+    "split": "Real",
+    "block_match": 0.4707798888321943,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9166666666666666,
+    "color_similarity": 0.9840263171643482
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0182",
+    "split": "Real",
+    "block_match": 0.8755497023891826,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9610176917989417,
+    "color_similarity": 0.9708458752594077
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0119",
+    "split": "Real",
+    "block_match": 0.93649646861485,
+    "text_similarity": 0.9888888888888889,
+    "position_similarity": 0.9976350308641976,
+    "color_similarity": 0.9597937978633552
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0119",
+    "split": "Real",
+    "block_match": 0.9664740933278805,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9523090277777778,
+    "color_similarity": 0.9664139023151166
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0119",
+    "split": "Real",
+    "block_match": 0.9139875894951148,
+    "text_similarity": 0.9800000000000001,
+    "position_similarity": 0.9153622685185185,
+    "color_similarity": 0.9621579811259192
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0179",
+    "split": "Real",
+    "block_match": 0.9789328700632377,
+    "text_similarity": 0.9583333333333333,
+    "position_similarity": 0.9972714120370371,
+    "color_similarity": 0.9779857985975533
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0179",
+    "split": "Real",
+    "block_match": 0.6383439658827544,
+    "text_similarity": 0.796150498583995,
+    "position_similarity": 0.8467428626543211,
+    "color_similarity": 0.8985458056635887
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0179",
+    "split": "Real",
+    "block_match": 0.6165377927037443,
+    "text_similarity": 0.6799017975488563,
+    "position_similarity": 0.7835175540123457,
+    "color_similarity": 0.9128859078106091
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0015",
+    "split": "Real",
+    "block_match": 0.9993492461466936,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9957175925925927,
+    "color_similarity": 0.9898055145027552
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0015",
+    "split": "Real",
+    "block_match": 0.9066319527992107,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9237398726851852,
+    "color_similarity": 0.9636681261848529
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0015",
+    "split": "Real",
+    "block_match": 0.9347672201151809,
+    "text_similarity": 0.9058750773036487,
+    "position_similarity": 0.9406836970899471,
+    "color_similarity": 0.9514711827107772
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0203",
+    "split": "Real",
+    "block_match": 0.9840598164897851,
+    "text_similarity": 0.9730861296078686,
+    "position_similarity": 0.9801574074074073,
+    "color_similarity": 0.8328364646326241
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0203",
+    "split": "Real",
+    "block_match": 0.9782222510155051,
+    "text_similarity": 0.9905652764021863,
+    "position_similarity": 0.8348090277777779,
+    "color_similarity": 0.8690316194044811
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0203",
+    "split": "Real",
+    "block_match": 0.8084598453913989,
+    "text_similarity": 0.8986690328305236,
+    "position_similarity": 0.962644675925926,
+    "color_similarity": 0.9274432204525036
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0149",
+    "split": "Real",
+    "block_match": 0.9373893168023698,
+    "text_similarity": 0.9166666666666666,
+    "position_similarity": 0.9924377893518519,
+    "color_similarity": 0.8697204864289642
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0149",
+    "split": "Real",
+    "block_match": 0.817393565048445,
+    "text_similarity": 0.8571428571428571,
+    "position_similarity": 0.9086207561728395,
+    "color_similarity": 0.6802844902731983
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0149",
+    "split": "Real",
+    "block_match": 0.33198935148153613,
+    "text_similarity": 0.6865671641791045,
+    "position_similarity": 0.48277777777777775,
+    "color_similarity": 0.5302262547667858
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0167",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9558117477809531,
+    "position_similarity": 0.9917857142857144,
+    "color_similarity": 0.9861327917824154
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0167",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.8710124313751902,
+    "position_similarity": 0.9647205687830688,
+    "color_similarity": 0.7646728137303723
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0167",
+    "split": "Real",
+    "block_match": 0.8225724275102595,
+    "text_similarity": 0.9377467158480554,
+    "position_similarity": 0.9909529320987654,
+    "color_similarity": 0.9782651272177693
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0145",
+    "split": "Real",
+    "block_match": 0.9753078992846672,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9942901234567901,
+    "color_similarity": 0.8188590318766504
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0145",
+    "split": "Real",
+    "block_match": 0.9945692256118002,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9981626157407408,
+    "color_similarity": 0.961580018418369
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0145",
+    "split": "Real",
+    "block_match": 0.9925241080805831,
+    "text_similarity": 1.0,
+    "position_similarity": 0.7553009259259259,
+    "color_similarity": 0.9182205797614513
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0244",
+    "split": "Real",
+    "block_match": 0.9692097450260823,
+    "text_similarity": 1.0,
+    "position_similarity": 0.996558449074074,
+    "color_similarity": 0.99373291413456
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0244",
+    "split": "Real",
+    "block_match": 0.9270257032470145,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9372749485596708,
+    "color_similarity": 0.9477241142915767
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0244",
+    "split": "Real",
+    "block_match": 0.7332507149514688,
+    "text_similarity": 0.8735507246376811,
+    "position_similarity": 0.9736299189814814,
+    "color_similarity": 0.9709102460783074
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0136",
+    "split": "Real",
+    "block_match": 0.5157442856389515,
+    "text_similarity": 0.96,
+    "position_similarity": 0.9926828703703705,
+    "color_similarity": 0.9508102819627009
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0136",
+    "split": "Real",
+    "block_match": 0.40055212978780624,
+    "text_similarity": 1.0,
+    "position_similarity": 0.856772762345679,
+    "color_similarity": 0.9716231588270282
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0136",
+    "split": "Real",
+    "block_match": 0.4953151358052519,
+    "text_similarity": 0.8863636363636364,
+    "position_similarity": 0.9114699074074073,
+    "color_similarity": 0.953791604068826
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0062",
+    "split": "Real",
+    "block_match": 0.7971964487217424,
+    "text_similarity": 0.8333333333333334,
+    "position_similarity": 0.9876707175925926,
+    "color_similarity": 0.7389235699326259
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0062",
+    "split": "Real",
+    "block_match": 0.901763369051634,
+    "text_similarity": 0.8963672731965414,
+    "position_similarity": 0.8461162551440329,
+    "color_similarity": 0.7064172402906556
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0062",
+    "split": "Real",
+    "block_match": 0.35212940896932515,
+    "text_similarity": 1.0,
+    "position_similarity": 0.8441550925925927,
+    "color_similarity": 0.6127022330798687
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0210",
+    "split": "Real",
+    "block_match": 0.9963635860076346,
+    "text_similarity": 0.9484848484848485,
+    "position_similarity": 0.9841435185185186,
+    "color_similarity": 0.9550179604380615
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0210",
+    "split": "Real",
+    "block_match": 0.24147444445605276,
+    "text_similarity": 1.0,
+    "position_similarity": 0.929537037037037,
+    "color_similarity": 0.8768204266880646
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0210",
+    "split": "Real",
+    "block_match": 0.11057232774257593,
+    "text_similarity": 1.0,
+    "position_similarity": 0.7132407407407407,
+    "color_similarity": 0.7238499612256643
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0135",
+    "split": "Real",
+    "block_match": 0.9999999999999999,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9978949652777778,
+    "color_similarity": 0.9826048241119663
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0135",
+    "split": "Real",
+    "block_match": 0.7649718142134357,
+    "text_similarity": 0.9666666666666667,
+    "position_similarity": 0.9057175925925925,
+    "color_similarity": 0.9325746020482606
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0135",
+    "split": "Real",
+    "block_match": 0.9191788209487913,
+    "text_similarity": 1.0,
+    "position_similarity": 0.8729793595679012,
+    "color_similarity": 0.8734174096108432
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0248",
+    "split": "Real",
+    "block_match": 0.9808104011150169,
+    "text_similarity": 0.9981481481481481,
+    "position_similarity": 0.9597453703703704,
+    "color_similarity": 0.9872458149250433
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0248",
+    "split": "Real",
+    "block_match": 0.7497550741160046,
+    "text_similarity": 0.9972477064220182,
+    "position_similarity": 0.9627893518518519,
+    "color_similarity": 0.9544473198119535
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0248",
+    "split": "Real",
+    "block_match": 0.8741067899015224,
+    "text_similarity": 0.9333333333333333,
+    "position_similarity": 0.915489417989418,
+    "color_similarity": 0.9609241677946697
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0143",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9961389961389961,
+    "position_similarity": 0.9938425925925927,
+    "color_similarity": 0.87634906148046
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0143",
+    "split": "Real",
+    "block_match": 0.9668362471306375,
+    "text_similarity": 0.9945945945945945,
+    "position_similarity": 0.5375752314814815,
+    "color_similarity": 0.9544703496375135
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0143",
+    "split": "Real",
+    "block_match": 0.18592900896416412,
+    "text_similarity": 1.0,
+    "position_similarity": 0.6683796296296296,
+    "color_similarity": 0.9642527020389767
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0218",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9978991596638656,
+    "position_similarity": 0.9962640542328041,
+    "color_similarity": 0.9897008107964089
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0218",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9910714285714286,
+    "position_similarity": 0.907149470899471,
+    "color_similarity": 0.9744832871751791
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0218",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9389997757344696,
+    "position_similarity": 0.9136772486772488,
+    "color_similarity": 0.9702261398215789
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0093",
+    "split": "Real",
+    "block_match": 0.9257148234667324,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9969184027777778,
+    "color_similarity": 0.9852633451756196
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0093",
+    "split": "Real",
+    "block_match": 0.041772430105204005,
+    "text_similarity": 0.8412698412698413,
+    "position_similarity": 0.9862037037037038,
+    "color_similarity": 0.9111484970464229
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0093",
+    "split": "Real",
+    "block_match": 0.046667457535389444,
+    "text_similarity": 0.5714285714285714,
+    "position_similarity": 0.9852777777777777,
+    "color_similarity": 0.9839065018642275
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0094",
+    "split": "Real",
+    "block_match": 0.8628703329268047,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9910563973063973,
+    "color_similarity": 0.9842664135704329
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0094",
+    "split": "Real",
+    "block_match": 0.6577197491295251,
+    "text_similarity": 1.0,
+    "position_similarity": 0.92559375,
+    "color_similarity": 0.9353558824686699
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0094",
+    "split": "Real",
+    "block_match": 0.7173359094087057,
+    "text_similarity": 0.9464285714285714,
+    "position_similarity": 0.9351258680555555,
+    "color_similarity": 0.7309398719853393
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0232",
+    "split": "Real",
+    "block_match": 0.8420853247559523,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9980472883597883,
+    "color_similarity": 0.9835108351843063
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0232",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9692585358796296,
+    "color_similarity": 0.9656266025802269
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0232",
+    "split": "Real",
+    "block_match": 0.9656470569819481,
+    "text_similarity": 1.0,
+    "position_similarity": 0.975126350308642,
+    "color_similarity": 0.9288388528819955
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0199",
+    "split": "Real",
+    "block_match": 0.46551510415694963,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9964708719135804,
+    "color_similarity": 0.971565707975404
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0199",
+    "split": "Real",
+    "block_match": 0.6598947404732856,
+    "text_similarity": 1.0,
+    "position_similarity": 0.71375,
+    "color_similarity": 0.9660235866601624
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0199",
+    "split": "Real",
+    "block_match": 0.3358852544499451,
+    "text_similarity": 0.7333333333333334,
+    "position_similarity": 0.8686487268518518,
+    "color_similarity": 0.8562850680859253
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0054",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9956709956709957,
+    "position_similarity": 0.9965477693602693,
+    "color_similarity": 0.9509493461435968
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0054",
+    "split": "Real",
+    "block_match": 0.857215519127704,
+    "text_similarity": 0.9824561403508771,
+    "position_similarity": 0.909156378600823,
+    "color_similarity": 0.8635510385476243
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0054",
+    "split": "Real",
+    "block_match": 0.8785860536990536,
+    "text_similarity": 0.987012987012987,
+    "position_similarity": 0.8840203373015874,
+    "color_similarity": 0.8584628878697186
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0086",
+    "split": "Real",
+    "block_match": 0.701500032888328,
+    "text_similarity": 0.9249458874458875,
+    "position_similarity": 0.9969864004629629,
+    "color_similarity": 0.9571838540451132
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0086",
+    "split": "Real",
+    "block_match": 0.6387292869537514,
+    "text_similarity": 0.7722567287784678,
+    "position_similarity": 0.8855092592592593,
+    "color_similarity": 0.933575808972658
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0086",
+    "split": "Real",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0126",
+    "split": "Real",
+    "block_match": 1.0,
+    "text_similarity": 0.9992952783650458,
+    "position_similarity": 0.9887672265288544,
+    "color_similarity": 0.994834526534906
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0126",
+    "split": "Real",
+    "block_match": 0.8063022647899551,
+    "text_similarity": 0.9971675845790717,
+    "position_similarity": 0.7540248842592593,
+    "color_similarity": 0.9811296696754181
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0126",
+    "split": "Real",
+    "block_match": 0.8612971968228018,
+    "text_similarity": 0.9833115665793348,
+    "position_similarity": 0.8201155264060355,
+    "color_similarity": 0.9856474108408179
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0106",
+    "split": "Real",
+    "block_match": 0.9799973432576452,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9959953703703703,
+    "color_similarity": 0.9758061195286738
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0106",
+    "split": "Real",
+    "block_match": 0.9667513872753971,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9097916666666667,
+    "color_similarity": 0.8707729071189749
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0106",
+    "split": "Real",
+    "block_match": 0.9748215749284792,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9121064814814814,
+    "color_similarity": 0.807738122931798
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0016",
+    "split": "Real",
+    "block_match": 0.563601345107473,
+    "text_similarity": 0.993939393939394,
+    "position_similarity": 0.9940367213804714,
+    "color_similarity": 0.9463670854419586
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0016",
+    "split": "Real",
+    "block_match": 0.011187736063520503,
+    "text_similarity": 0.6666666666666666,
+    "position_similarity": 0.43515625,
+    "color_similarity": 0.7344643775714279
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0016",
+    "split": "Real",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0250",
+    "split": "Real",
+    "block_match": 0.8832298548642565,
+    "text_similarity": 0.9455713976002369,
+    "position_similarity": 0.9333013888888889,
+    "color_similarity": 0.918485850401464
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0250",
+    "split": "Real",
+    "block_match": 0.6025511763064252,
+    "text_similarity": 0.7855472743630639,
+    "position_similarity": 0.7613565779320988,
+    "color_similarity": 0.7685983131756569
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0250",
+    "split": "Real",
+    "block_match": 0.9065957714781304,
+    "text_similarity": 0.9056246733119894,
+    "position_similarity": 0.7159429976851851,
+    "color_similarity": 0.9247920101347397
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0083",
+    "split": "Real",
+    "block_match": 0.9759334949249754,
+    "text_similarity": 0.9828282828282827,
+    "position_similarity": 0.958613884066358,
+    "color_similarity": 0.9589709738753558
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0083",
+    "split": "Real",
+    "block_match": 0.8266715329470495,
+    "text_similarity": 0.878464117714636,
+    "position_similarity": 0.6482063589324618,
+    "color_similarity": 0.9219761953897532
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0083",
+    "split": "Real",
+    "block_match": 0.8607101812214546,
+    "text_similarity": 0.90109105532316,
+    "position_similarity": 0.6397037662662662,
+    "color_similarity": 0.7834716925870288
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0174",
+    "split": "Real",
+    "block_match": 0.9712710558078457,
+    "text_similarity": 0.9583333333333333,
+    "position_similarity": 0.9697311253561254,
+    "color_similarity": 0.9509386661052839
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0174",
+    "split": "Real",
+    "block_match": 0.2749958295679432,
+    "text_similarity": 0.7073830409356725,
+    "position_similarity": 0.8003660300925926,
+    "color_similarity": 0.8199938757060576
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0174",
+    "split": "Real",
+    "block_match": 0.8220634582538197,
+    "text_similarity": 0.7444444444444445,
+    "position_similarity": 0.8150434027777778,
+    "color_similarity": 0.7780895525251741
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0034",
+    "split": "Real",
+    "block_match": 0.9858668988483253,
+    "text_similarity": 0.9988505747126436,
+    "position_similarity": 0.9966774691358025,
+    "color_similarity": 0.9769159132123861
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0034",
+    "split": "Real",
+    "block_match": 0.8600469386599573,
+    "text_similarity": 0.9681159420289855,
+    "position_similarity": 0.9425038580246915,
+    "color_similarity": 0.9210255652237194
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0034",
+    "split": "Real",
+    "block_match": 0.8693873628882809,
+    "text_similarity": 0.9561352657004831,
+    "position_similarity": 0.9179980709876543,
+    "color_similarity": 0.9360452459249219
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0205",
+    "split": "Real",
+    "block_match": 0.94374884818061,
+    "text_similarity": 0.9854986648090096,
+    "position_similarity": 0.9909641846707817,
+    "color_similarity": 0.9636876243957724
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0205",
+    "split": "Real",
+    "block_match": 0.9147761161366973,
+    "text_similarity": 0.9423629531388151,
+    "position_similarity": 0.937505341880342,
+    "color_similarity": 0.8443695093041887
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0205",
+    "split": "Real",
+    "block_match": 0.8616049599329255,
+    "text_similarity": 0.8847484520921015,
+    "position_similarity": 0.8084881365740741,
+    "color_similarity": 0.8879034357238642
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0188",
+    "split": "Real",
+    "block_match": 0.9662624569115358,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9952572016460906,
+    "color_similarity": 0.9583617126133043
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0188",
+    "split": "Real",
+    "block_match": 0.9454382865721961,
+    "text_similarity": 0.9296035805626599,
+    "position_similarity": 0.9598907696759259,
+    "color_similarity": 0.8993168096416227
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0188",
+    "split": "Real",
+    "block_match": 0.9719736058874463,
+    "text_similarity": 0.8953846153846154,
+    "position_similarity": 0.8295069444444444,
+    "color_similarity": 0.8312417954812956
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0195",
+    "split": "Real",
+    "block_match": 0.9948660542629697,
+    "text_similarity": 0.980695847362514,
+    "position_similarity": 0.9973616372053872,
+    "color_similarity": 0.9252249937840865
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0195",
+    "split": "Real",
+    "block_match": 0.7288583565281361,
+    "text_similarity": 0.9208504801097394,
+    "position_similarity": 0.945275848765432,
+    "color_similarity": 0.8875788910079921
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0195",
+    "split": "Real",
+    "block_match": 0.7676008705035539,
+    "text_similarity": 0.9181593714927047,
+    "position_similarity": 0.8106250000000002,
+    "color_similarity": 0.8636655390966655
+  },
+  {
+    "arm": "ours",
+    "screen_id": "rr0124",
+    "split": "Real",
+    "block_match": 0.6179310198999624,
+    "text_similarity": 0.9464144451356726,
+    "position_similarity": 0.9735905349794238,
+    "color_similarity": 0.9396198442777126
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "rr0124",
+    "split": "Real",
+    "block_match": 0.5410160738725346,
+    "text_similarity": 0.9675245098039216,
+    "position_similarity": 0.875954861111111,
+    "color_similarity": 0.8837741731077651
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "rr0124",
+    "split": "Real",
+    "block_match": 0.5806383439066736,
+    "text_similarity": 0.9144573144573145,
+    "position_similarity": 0.6294135802469136,
+    "color_similarity": 0.9045246764828049
+  },
+  {
+    "arm": "ours",
+    "screen_id": "fr.gan.pat.pprod",
+    "split": "Unseen",
+    "block_match": 0.8581331201279233,
+    "text_similarity": 0.9824561403508771,
+    "position_similarity": 0.9839506172839506,
+    "color_similarity": 0.6579568845608375
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "fr.gan.pat.pprod",
+    "split": "Unseen",
+    "block_match": 0.8743172106273611,
+    "text_similarity": 0.975,
+    "position_similarity": 0.9235042735042736,
+    "color_similarity": 0.9429982274699403
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "fr.gan.pat.pprod",
+    "split": "Unseen",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.lottenc.as.emp.lemp.base",
+    "split": "Unseen",
+    "block_match": 0.924823168399033,
+    "text_similarity": 0.966013071895425,
+    "position_similarity": 0.8587094907407407,
+    "color_similarity": 0.9244761187483486
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.lottenc.as.emp.lemp.base",
+    "split": "Unseen",
+    "block_match": 0.6696292863398752,
+    "text_similarity": 0.8666666666666667,
+    "position_similarity": 0.8571325231481481,
+    "color_similarity": 0.6290744293524402
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.lottenc.as.emp.lemp.base",
+    "split": "Unseen",
+    "block_match": 0.9403939918213274,
+    "text_similarity": 0.9520833333333334,
+    "position_similarity": 0.9029803240740741,
+    "color_similarity": 0.9366530556625648
+  },
+  {
+    "arm": "ours",
+    "screen_id": "fun.podcastworld.gtm",
+    "split": "Unseen",
+    "block_match": 0.5175690845622721,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9976273148148147,
+    "color_similarity": 0.9941081948609555
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "fun.podcastworld.gtm",
+    "split": "Unseen",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "fun.podcastworld.gtm",
+    "split": "Unseen",
+    "block_match": 0.754410480349345,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9981481481481482,
+    "color_similarity": 0.6609423123112939
+  },
+  {
+    "arm": "ours",
+    "screen_id": "cypto.trade.manager",
+    "split": "Unseen",
+    "block_match": 0.9513905842143809,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9980175688509022,
+    "color_similarity": 0.9856048135261175
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "cypto.trade.manager",
+    "split": "Unseen",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9564221272554606,
+    "color_similarity": 0.9400965141419945
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "cypto.trade.manager",
+    "split": "Unseen",
+    "block_match": 0.862991768514868,
+    "text_similarity": 1.0,
+    "position_similarity": 0.975071225071225,
+    "color_similarity": 0.9431034887729819
+  },
+  {
+    "arm": "ours",
+    "screen_id": "hk.com.nineyi.shop.s000017",
+    "split": "Unseen",
+    "block_match": 0.5960497487542936,
+    "text_similarity": 1.0,
+    "position_similarity": 0.996369395711501,
+    "color_similarity": 0.9317098785524656
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "hk.com.nineyi.shop.s000017",
+    "split": "Unseen",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "hk.com.nineyi.shop.s000017",
+    "split": "Unseen",
+    "block_match": 0.5830567252270469,
+    "text_similarity": 1.0,
+    "position_similarity": 0.8218871832358674,
+    "color_similarity": 0.8476245953282777
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.unlimited.hotspot.vpnbrazil.secure.proxy",
+    "split": "Unseen",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9969118265993266,
+    "color_similarity": 0.9893907791150361
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.unlimited.hotspot.vpnbrazil.secure.proxy",
+    "split": "Unseen",
+    "block_match": 0.9929495646075623,
+    "text_similarity": 0.9243939393939394,
+    "position_similarity": 0.9521875,
+    "color_similarity": 0.8811610984136713
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.unlimited.hotspot.vpnbrazil.secure.proxy",
+    "split": "Unseen",
+    "block_match": 0.9419208973192,
+    "text_similarity": 0.9660087719298246,
+    "position_similarity": 0.9603443287037037,
+    "color_similarity": 0.9349478937245639
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.halloglobal.flutterapp.hallo",
+    "split": "Unseen",
+    "block_match": 0.9999999999999999,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9976792497625832,
+    "color_similarity": 0.9413718991355009
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.halloglobal.flutterapp.hallo",
+    "split": "Unseen",
+    "block_match": 0.8011105809264508,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9664084757834758,
+    "color_similarity": 0.9513466410588811
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.halloglobal.flutterapp.hallo",
+    "split": "Unseen",
+    "block_match": 0.9579199544021516,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9761039886039885,
+    "color_similarity": 0.9464979783212042
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.xaurum.pe",
+    "split": "Unseen",
+    "block_match": 0.9766500898438489,
+    "text_similarity": 1.0,
+    "position_similarity": 0.987173551756885,
+    "color_similarity": 0.9908996271473697
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.xaurum.pe",
+    "split": "Unseen",
+    "block_match": 0.2201885865722474,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9356481481481482,
+    "color_similarity": 0.9484822028039772
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.xaurum.pe",
+    "split": "Unseen",
+    "block_match": 0.5311829042262309,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9848765432098765,
+    "color_similarity": 0.9706793329447124
+  },
+  {
+    "arm": "ours",
+    "screen_id": "in.fulldive.shell",
+    "split": "Unseen",
+    "block_match": 0.7900022529011592,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9014684606481481,
+    "color_similarity": 0.9628366090085094
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "in.fulldive.shell",
+    "split": "Unseen",
+    "block_match": 0.7816118770954144,
+    "text_similarity": 0.9425287356321839,
+    "position_similarity": 0.9532036833983106,
+    "color_similarity": 0.9712916748626123
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "in.fulldive.shell",
+    "split": "Unseen",
+    "block_match": 0.9410384900126259,
+    "text_similarity": 0.8108974358974359,
+    "position_similarity": 0.8488700048732943,
+    "color_similarity": 0.9281570477502958
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.hc360.myhealthcheck360",
+    "split": "Unseen",
+    "block_match": 1.0,
+    "text_similarity": 0.9947089947089948,
+    "position_similarity": 0.9960615997942388,
+    "color_similarity": 0.9844042221503861
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.hc360.myhealthcheck360",
+    "split": "Unseen",
+    "block_match": 0.9906060455516464,
+    "text_similarity": 0.9026041666666667,
+    "position_similarity": 0.9468749999999999,
+    "color_similarity": 0.8238113031839425
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.hc360.myhealthcheck360",
+    "split": "Unseen",
+    "block_match": 0.5866846031551913,
+    "text_similarity": 0.9841269841269842,
+    "position_similarity": 0.9784529320987655,
+    "color_similarity": 0.9138351339048483
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.sports.schedules.football.ncaa",
+    "split": "Unseen",
+    "block_match": 0.9817866491616218,
+    "text_similarity": 0.9824089635854341,
+    "position_similarity": 0.9957962962962964,
+    "color_similarity": 0.9720530043558863
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.sports.schedules.football.ncaa",
+    "split": "Unseen",
+    "block_match": 0.9251393825424294,
+    "text_similarity": 0.9579657165559577,
+    "position_similarity": 0.9645936422252213,
+    "color_similarity": 0.9334437718227399
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.sports.schedules.football.ncaa",
+    "split": "Unseen",
+    "block_match": 0.9058286674794921,
+    "text_similarity": 0.8451228489116364,
+    "position_similarity": 0.9461752136752134,
+    "color_similarity": 0.9397281821867262
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.ifs.banking.fiid4794",
+    "split": "Unseen",
+    "block_match": 0.961341098734984,
+    "text_similarity": 0.9553571428571429,
+    "position_similarity": 0.9724702380952381,
+    "color_similarity": 0.9973927849577693
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.ifs.banking.fiid4794",
+    "split": "Unseen",
+    "block_match": 0.9586457620019072,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9442901234567902,
+    "color_similarity": 0.9897971460034348
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.ifs.banking.fiid4794",
+    "split": "Unseen",
+    "block_match": 0.936890075087964,
+    "text_similarity": 0.8862137613537389,
+    "position_similarity": 0.8502314814814814,
+    "color_similarity": 0.9753490971233046
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.wisedigital.staffing.fortemandmode",
+    "split": "Unseen",
+    "block_match": 0.9945260666402511,
+    "text_similarity": 0.9759358288770054,
+    "position_similarity": 0.9918126780626781,
+    "color_similarity": 0.9868922784423141
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.wisedigital.staffing.fortemandmode",
+    "split": "Unseen",
+    "block_match": 0.8800723159289298,
+    "text_similarity": 0.8990514905149052,
+    "position_similarity": 0.8552350427350428,
+    "color_similarity": 0.9580182528948741
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.wisedigital.staffing.fortemandmode",
+    "split": "Unseen",
+    "block_match": 0.9909092501445061,
+    "text_similarity": 0.9440693163519249,
+    "position_similarity": 0.9359449192782525,
+    "color_similarity": 0.9651636978587397
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.xdevel.radiolombardia",
+    "split": "Unseen",
+    "block_match": 0.3384250269687163,
+    "text_similarity": 0.9759725400457666,
+    "position_similarity": 0.9981843171296296,
+    "color_similarity": 0.9776861254253969
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.xdevel.radiolombardia",
+    "split": "Unseen",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.xdevel.radiolombardia",
+    "split": "Unseen",
+    "block_match": 0.0,
+    "text_similarity": 0.0,
+    "position_similarity": 0.0,
+    "color_similarity": 0.0
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.dukaan.app",
+    "split": "Unseen",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9829603909465021,
+    "color_similarity": 0.9736774623699015
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.dukaan.app",
+    "split": "Unseen",
+    "block_match": 0.8972564693131011,
+    "text_similarity": 0.9897959183673469,
+    "position_similarity": 0.9592716600529101,
+    "color_similarity": 0.9588085282439897
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.dukaan.app",
+    "split": "Unseen",
+    "block_match": 0.9410271567161586,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9572952835648147,
+    "color_similarity": 0.9485314226302497
+  },
+  {
+    "arm": "ours",
+    "screen_id": "uni.UNIB6CFA1E",
+    "split": "Unseen",
+    "block_match": 0.994290458365498,
+    "text_similarity": 1.0,
+    "position_similarity": 0.995190081908832,
+    "color_similarity": 0.9663442615718123
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "uni.UNIB6CFA1E",
+    "split": "Unseen",
+    "block_match": 0.9863405803010782,
+    "text_similarity": 0.9494017094017094,
+    "position_similarity": 0.938263888888889,
+    "color_similarity": 0.9419307509116983
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "uni.UNIB6CFA1E",
+    "split": "Unseen",
+    "block_match": 0.9298008225888442,
+    "text_similarity": 0.9284560072122131,
+    "position_similarity": 0.9018647119341564,
+    "color_similarity": 0.9528866560441462
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.bloomandwild",
+    "split": "Unseen",
+    "block_match": 1.0,
+    "text_similarity": 0.9938271604938271,
+    "position_similarity": 0.9946807484567901,
+    "color_similarity": 0.979144121251422
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.bloomandwild",
+    "split": "Unseen",
+    "block_match": 0.9778954907359179,
+    "text_similarity": 0.9925925925925926,
+    "position_similarity": 0.8617592592592593,
+    "color_similarity": 0.9705054573184826
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.bloomandwild",
+    "split": "Unseen",
+    "block_match": 1.0,
+    "text_similarity": 0.9938271604938271,
+    "position_similarity": 0.9704137731481483,
+    "color_similarity": 0.9743829622374854
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.fitocracy.xpt",
+    "split": "Unseen",
+    "block_match": 1.0,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9957349537037036,
+    "color_similarity": 0.9774718257887347
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.fitocracy.xpt",
+    "split": "Unseen",
+    "block_match": 0.8554723686648363,
+    "text_similarity": 0.9222465810627416,
+    "position_similarity": 0.9524421296296296,
+    "color_similarity": 0.9671937940244177
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.fitocracy.xpt",
+    "split": "Unseen",
+    "block_match": 0.9738718380479622,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9483217592592592,
+    "color_similarity": 0.9721978963771367
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.ripalip",
+    "split": "Unseen",
+    "block_match": 1.0000000000000002,
+    "text_similarity": 0.9912280701754387,
+    "position_similarity": 0.9930436847103513,
+    "color_similarity": 0.9039034860324734
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.ripalip",
+    "split": "Unseen",
+    "block_match": 0.9967608594798151,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9674857549857551,
+    "color_similarity": 0.9301514128856408
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.ripalip",
+    "split": "Unseen",
+    "block_match": 0.30873677160080376,
+    "text_similarity": 1.0,
+    "position_similarity": 0.9050035612535613,
+    "color_similarity": 0.93334886374639
+  },
+  {
+    "arm": "ours",
+    "screen_id": "com.tvb.mytvsuper",
+    "split": "Unseen",
+    "block_match": 0.9808570832517306,
+    "text_similarity": 0.9781594291326159,
+    "position_similarity": 0.9889756944444446,
+    "color_similarity": 0.9589430288090153
+  },
+  {
+    "arm": "layoutcoder",
+    "screen_id": "com.tvb.mytvsuper",
+    "split": "Unseen",
+    "block_match": 0.7672098701689846,
+    "text_similarity": 0.9854096520763187,
+    "position_similarity": 0.9636445473251027,
+    "color_similarity": 0.9523685464973587
+  },
+  {
+    "arm": "dcgen",
+    "screen_id": "com.tvb.mytvsuper",
+    "split": "Unseen",
+    "block_match": 0.9228622960734146,
+    "text_similarity": 0.8927521384914366,
+    "position_similarity": 0.9692226080246913,
+    "color_similarity": 0.9428018385641067
+  }
+]

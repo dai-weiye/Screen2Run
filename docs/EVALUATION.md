@@ -239,3 +239,21 @@ these paid or Android steps. Regenerating models and rerendering code requires
 the upstream datasets and dependencies and may vary with provider responses,
 runtime versions, fonts, and OCR versions; that does not authorize changing the
 frozen numeric observations.
+
+## 5. Fixed-120 follow-up experiments
+
+The numerical package under
+`supplement/terminal_refinement_v13_20261004/` records three later controls on
+the same 120-screen cohort: shared asset recovery, OCR sensitivity with only
+nonempty recognized text, and terminal refinement. Run its standalone verifier
+after installing `requirements-analysis.txt`:
+
+```bash
+python supplement/terminal_refinement_v13_20261004/recompute_statistics.py
+```
+
+The verifier checks file identities, paired rows, split denominators, means,
+Wilcoxon tests, Holm correction, Cliff's delta, and paired bootstrap intervals.
+The package reproduces these statistics from saved per-screen scores. Its README
+states the separate experimental boundaries and the development-set status of
+the terminal-refinement result.

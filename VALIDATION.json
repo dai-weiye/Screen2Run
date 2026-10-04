@@ -1,6 +1,6 @@
 {
   "schema": "screen2run-release-validation/1",
-  "release_date": "2026-10-02",
+  "release_date": "2026-10-04",
   "statistical_reproduction": {
     "schema": "screen2run-reproduction-verification/1",
     "passed": true,
@@ -22,6 +22,20 @@
     "mismatches": []
   },
   "numeric_rows_and_order_preserved": true,
+  "supplementary_statistical_reproduction": {
+    "passed": true,
+    "fixed_screen_cohort": 120,
+    "methods_per_experiment": 3,
+    "experiments": [
+      "shared_assets_v1",
+      "ocr_sensitivity_v2",
+      "terminal_refinement_v13"
+    ],
+    "statistical_cells_checked": 144,
+    "maximum_absolute_error": 1.4210854715202004e-14,
+    "model_calls": 0,
+    "scope": "statistics recomputed from recorded per-screen scores"
+  },
   "measurement_change": "portable image path only",
   "prompt_files_exact": 22,
   "new_model_calls": 0,
@@ -31,7 +45,8 @@
     "prompt identity",
     "module and CLI checks",
     "synthetic runtime contracts",
-    "English and privacy scan"
+    "English and privacy scan",
+    "fixed-120 follow-up statistical verification"
   ],
   "external_execution_requirements": [
     "API credentials for generation",

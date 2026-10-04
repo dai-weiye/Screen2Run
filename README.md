@@ -1,6 +1,6 @@
 # Screen2Run
 
-**Screen2Run: From Screenshots to Runnable Android GUIs**
+**Screen2Run: Execution-Guided Android GUI Generation from Screenshots**
 
 Screen2Run reconstructs an Android interface from a screenshot. Five model
 sessions extract a layout, enrich its appearance, generate XML, review the draft,
@@ -27,6 +27,14 @@ comparisons, human-study statistics, and paper-style figures from frozen data.
 It writes only to the selected output directory. See
 [evaluation instructions](docs/EVALUATION.md) for statistical families and outputs.
 
+The later fixed-120 controls have a separate, path-free numerical package. It
+recomputes the shared-asset control, nonempty-text OCR sensitivity analysis, and
+terminal-refinement statistics without model calls or emulator access:
+
+```sh
+python supplement/terminal_refinement_v13_20261004/recompute_statistics.py
+```
+
 For the complete offline test suite, install `requirements-test.txt` and run
 `python -m pytest tests -q`. Runtime contract tests use synthetic inputs and
 mock model responses; they do not call paid APIs or start an emulator.
@@ -50,6 +58,7 @@ action; verification and statistical replication do not invoke models.
 | `data/element_measurements/` | Input-derived element measurements for the 600-screen cohort |
 | `data/screen_lists/` | Main 600-screen and backbone 120-screen lists, source mappings, and hashes |
 | `data/human_study/` | Anonymous 60-interface + 60-code ratings, questionnaire, and 180 displayed XML files |
+| `supplement/` | Fixed-120 follow-up score records, protocols, and standalone statistical verification |
 | `docs/` | Reproduction, dataset acquisition, protocol, and paper-to-code mapping |
 | `tests/` | Offline contract, runtime, statistics, and human-data tests |
 

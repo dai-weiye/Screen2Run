@@ -1,12 +1,11 @@
 {
-  "schema": "screen2run-release-manifest/1",
   "files": {
     ".gitignore": "2da97853db947e78aa9534b253dd9d2a7ae792c7549df0e2aa1b6df27e75fb48",
     "LICENSE": "403ace5190e48f8fe9b91c83a2457af05075f59136695d1fa59eab70e229a2a5",
     "LICENSES/LayoutCoder-Apache-2.0.txt": "aca3d038769f0f6cff147f03192c88a8c1f68de8ecd0fcd28b8299cf2158e786",
     "NOTICE": "e1c1aabbacfa2a80f8fdde2fc82720806194c66de448a38b59fabcf745abd1ca",
-    "README.md": "8b333a4a88dbe0d8784392f173b4fa844b656b9c20c60ea75c4a599d2e057b2b",
-    "VALIDATION.json": "15023f78aa6dea6aa32ea01206d550151b347b3a8f60be1af06d5ca853eb9195",
+    "README.md": "0e1fba03046f1e886ba3f4062717bc891ad7020254d76010e74c4a9f31d1c341",
+    "VALIDATION.json": "237e0f261d805ab8fee046e7f075dbd0ff1a778703714f092dcf9684405c8571",
     "android_harness/__init__.py": "673791f966ce88a9bf630675b97b81515dd7cd20d11ef4e093c2fd43bb2a0c9d",
     "android_harness/attribute_filter.py": "4d9bc364afbe334c4b6fb19272565b4c07ad5d2ebc0072083e25981103dbf8af",
     "android_harness/batch_render.py": "3d07d46d18bee7c1c4bd4dadc7e60141b5ba845373b9ab88ed505e0e5fd1c0e6",
@@ -871,9 +870,9 @@
     "data/screen_lists/main_600.txt": "95bc3e17c33f9b6b12a8c2fd7865aa015d9f31fbd71e899c555aee882971ede4",
     "data/screen_lists/screens.json": "218cf88d868e50010575a7cc4d6a6410466ad494116d819a5b5bd3ad2b6b03af",
     "docs/DATASETS.md": "f4d6da9f8b1c4e2b31c26457a99e30858f9023ef855e454b7ba4bd101353d70c",
-    "docs/EVALUATION.md": "9eca7825b3be6a059fd8bed3814a3abb0c820bbb51df7627c6081f03528bcb76",
+    "docs/EVALUATION.md": "42c507a5a732dbc3a98b3caeccdbf11ff3027ddf8e0827ed084345ce9221102b",
     "docs/HUMAN_STUDY.md": "1937166203f557c1371db3fd88f811e4e4b55f8dafd38aca9c38d870159c9276",
-    "docs/METHOD_MAPPING.md": "74244a5885ca9cee12b668461a7d837315e680344aee4ee05fb5f4890640e2b0",
+    "docs/METHOD_MAPPING.md": "f2ef5811a4af499a3c78fe1ae3b231d48512572e6df184a5fa6346afcdfc4825",
     "docs/PROMPTS.md": "64c825bcf844276211ecb91bcf0eff97d35a174608cfc3194e9ec9d9ee921486",
     "docs/RUNTIME.md": "28e5f2ad695db0c44cdf7aa90b28bdb0812136d994f03eea2481e433eaab4524",
     "evaluation/clip_similarity.py": "accd6cca6ec377c3ab8dce7dfe789472c6ae0b1233d22bf23e9ff47d011cccd4",
@@ -936,10 +935,23 @@
     "scripts/compose_prompt.py": "4f764781849958150264e3a9920fc00b4cccb951f3e5f3faf27fc2977782143e",
     "scripts/prepare_screenshots.py": "52aebd232fbe82224215b19ebba4d8327b381f0762eef22d5447ed8b3c2f9d2b",
     "scripts/validate_release.py": "bfec6244cf462547bc7204f31c3f595fcbb9ec766f506f3ffc521e0ba1cf8e99",
+    "supplement/README.md": "5bc6262664cb5d6053e07c424de2c2f6ba43520195d74e6e3bb12e17b2f60a03",
+    "supplement/terminal_refinement_v13_20261004/README.md": "af7a23e6ba1ea6bd4a86b6f53778a48a150cbf9a444f3640083b524cf24401ae",
+    "supplement/terminal_refinement_v13_20261004/manifest.json": "1ab3e609e2dc23a8afb5047320485493b239176b3974f3684f416f9e0a12ef43",
+    "supplement/terminal_refinement_v13_20261004/ocr_sensitivity_v2_scores.json": "25c4e9c9f96f18fc8697e78519e743ebef8ac8951e57be51792ea907c075127a",
+    "supplement/terminal_refinement_v13_20261004/ocr_sensitivity_v2_statistics.json": "dd43fc30a59ec6e09e259747af4be32edd58dd350ea2683d972aa21dd4d953bf",
+    "supplement/terminal_refinement_v13_20261004/protocol.json": "9711716f825c8a46c52d529aa85972e7529802c86a43567c4e8439f7232abdb8",
+    "supplement/terminal_refinement_v13_20261004/recompute_statistics.py": "b760983ccff4b3d61aba75635b78d0f6826745ba9670f6c79dbf63084d7b8cfa",
+    "supplement/terminal_refinement_v13_20261004/shared_assets_v1_scores.json": "108405aa7386373fcf2565c4b15cdf1e016ff72d2faf7d0a4fef3fce385d7a6e",
+    "supplement/terminal_refinement_v13_20261004/shared_assets_v1_statistics.json": "71a0cd4c3b00cc7b4ad732f2028d35f8eacfab43f638d8a1a3c7ecd257375ae6",
+    "supplement/terminal_refinement_v13_20261004/terminal_refinement_v13_scores.json": "cfa102abcfe09b252f8be6a7978a284eaf4afbf39287bcb5f9c9014f31820d59",
+    "supplement/terminal_refinement_v13_20261004/terminal_refinement_v13_statistics.json": "a9fcac37e48f800be30c92d54888941377d1b8afebc88f2215a6e41abfc50933",
     "tests/test_evaluation_release.py": "edc0d931c16cb59af669f445340069a4c3ea67b9af695588bd8b18c49cd3e9f0",
     "tests/test_human_release.py": "96417afcef245a35599f28edb0bda5235919b6809796c84eb926175cea6772c2",
     "tests/test_prompt_composition.py": "64bfc8f8d6897154ea245b9dab196e9bdbd7f91e2736f2b1184a50463f74feb2",
     "tests/test_release_data.py": "5d58fb5507414f7ac8727f086a325b7e630cb00c8c4972200ccee8774e62ea8d",
-    "tests/test_runtime_release.py": "a1cb1db5cd27394553c34b69f2fde6fac80646fbdc9369f3f82b52d65da21390"
-  }
+    "tests/test_runtime_release.py": "a1cb1db5cd27394553c34b69f2fde6fac80646fbdc9369f3f82b52d65da21390",
+    "tests/test_supplement_release.py": "74f47bbda39b8852395b53a365864dfb9ca47d9eef71ee3957870b77bab417ea"
+  },
+  "schema": "screen2run-release-manifest/1"
 }

@@ -1,7 +1,7 @@
 # Paper, figure, and implementation correspondence
 
-The system is **Screen2Run**. The paper title is **Screen2Run: From Screenshots to
-Runnable Android GUIs**. Session labels denote model calls; Image Filling is a
+The system is **Screen2Run**. The paper title is **Screen2Run: Execution-Guided
+Android GUI Generation from Screenshots**. Session labels denote model calls; Image Filling is a
 deterministic, execution-guided module after those calls.
 
 | Figure / paper label | Implementation | Input and output |
