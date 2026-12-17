@@ -27,6 +27,13 @@ comparisons, human-study statistics, and paper-style figures from frozen data.
 It writes only to the selected output directory. See
 [evaluation instructions](docs/EVALUATION.md) for statistical families and outputs.
 
+To check the [60-screen coding agent comparison](docs/EVALUATION.md#6-coding-agents-and-layout-analysis)
+and the paired Image Filling measurements, run the following offline command.
+
+```sh
+python -B evaluation/verify_agent_results.py
+```
+
 The later fixed-120 controls have a separate, path-free numerical package. It
 recomputes the shared-asset control, nonempty-text OCR sensitivity analysis, and
 terminal-refinement statistics without model calls or emulator access:
@@ -54,9 +61,9 @@ action; verification and statistical replication do not invoke models.
 | `android_harness/` | Host app sources, compatibility rules, capture, fonts, and placeholder |
 | `experiments/` | Explicit generation and rendering plans, including five ablation variants |
 | `evaluation/` | Screenshot scoring, paired statistics, human-study analysis, and plotting |
-| `data/results/` | Frozen per-screen scores and expected paper statistics |
+| `data/results/` | Frozen benchmark scores, agent results, layout diagnostics and stage costs |
 | `data/element_measurements/` | Input-derived element measurements for the 600-screen cohort |
-| `data/screen_lists/` | Main 600-screen and backbone 120-screen lists, source mappings, and hashes |
+| `data/screen_lists/` | Benchmark (600), backbone (120) and agent (60) lists, source mappings and hashes |
 | `data/human_study/` | Anonymous 60-interface + 60-code ratings, questionnaire, and 180 displayed XML files |
 | `supplement/` | Fixed-120 follow-up score records, protocols, and standalone statistical verification |
 | `docs/` | Reproduction, dataset acquisition, protocol, and paper-to-code mapping |

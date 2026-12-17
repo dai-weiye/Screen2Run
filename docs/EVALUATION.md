@@ -257,3 +257,145 @@ Wilcoxon tests, Holm correction, Cliff's delta, and paired bootstrap intervals.
 The package reproduces these statistics from saved per-screen scores. Its README
 states the separate experimental boundaries and the development-set status of
 the terminal-refinement result.
+
+## 6. Coding agents and layout analysis
+
+We ran the agent comparison in December 2026 during review. It uses a
+stratified subset of the 600 benchmark screens and new model runs. The
+original RQ1-RQ4 scores and replication commands are unchanged.
+
+Run this command from the repository root using Python 3.11 or newer and
+NumPy from `requirements-analysis.txt`.
+
+```sh
+python -B evaluation/verify_agent_results.py
+```
+
+The verifier reads recorded measurements, checks screen membership and
+recomputes the results below. It requires no API key or emulator. Independent
+pixel scoring and layout regeneration require the corresponding images,
+layouts and runtime environment.
+
+| Data | Contents |
+| --- | --- |
+| [Screen list](../data/screen_lists/agents_60.txt) | One benchmark path per line, in study order |
+| [Task results](../data/results/agent_rows.json) | 300 initial tasks and 13 recovered outcomes, including resource use |
+| [Diagnostics](../data/results/agent_diagnostics.json) | Screen hashes and strata, OCR and image matches, label offsets |
+| [Image Filling](../data/results/image_filling.json) | Geometry and visual scores for 287 layouts, with batch processing times |
+| [Stage costs](../data/results/stage_cost_rows.json) | 180 timing and usage records for three configurations |
+| [Grounding](../data/results/grounding_sensitivity.json) | Anchor counts, spans, node removal, recall and CLIP sensitivity |
+| [Editability](../data/results/native_editability.json) | Control matches, text and image masking, short button edits |
+
+For the agent study, `number` or `screen` denotes a one-based line in the
+screen list. The `screen_id` and `split` fields match the benchmark. The
+`study_screen` field in the archived control audit uses a separate index.
+A JSON `null` indicates an unavailable or inapplicable measurement.
+[Agent statistics](../evaluation/agent_statistics.py) covers the comparisons
+and paired edits. [Layout statistics](../evaluation/layout_statistics.py)
+covers timing, sensitivity and editability.
+
+### Five workflows on 60 screens
+
+We sampled 25 Pix2Code-Easy, 25 ReDraw-Real and 10 MobileViews-X screens,
+stratifying by dataset and element count. The input hashes link to the original
+screen list. The sample excludes the 120-screen backbone subset and the
+60-screen human study.
+
+Screen2Run used S1-S5 and Image Filling. The clients were OpenHands SDK 1.69.0,
+OpenCode 1.19.6, Codex CLI 0.178.0 and Claude Code 2.1.348. All used
+DeepSeek-V4.1-Flash-1214 with temperature zero and thinking disabled on the
+same Android 15 host.
+Agents could inspect screenshots, detections, OCR and runtime hierarchies,
+edit XML, crop images, build and render. They had no shell or scorer access.
+Each agent crop had to cover less than 99% of the canvas. Screen2Run
+retained full-screen inpainting.
+
+### Initial runs and recovery
+
+Initial limits were 12 replies, 64,000 output tokens per reply, 512,000 total
+tokens, three renders and 30 minutes per task. A final call could cross the
+token limit. We counted its cost. Failures received zero for similarities
+and 255 for MAE. With this scoring, initial mean CLIP was .8148 for Screen2Run
+and .8130-.8670 across the agents. The verifier prints both complete tables.
+
+Each row averages the first valid final output on each of the 60 inputs.
+We kept every valid initial output. Recovery differed by workflow. We developed
+and evaluated the Screen2Run rules on the same eight failures. These results
+describe the tested recovery policies. Performance on new screens under
+equal recovery budgets remains unmeasured.
+
+| Method | Block-Match | Text | Position | Color | CLIP | SSIM | MAE | Seconds | CNY |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Screen2Run | .8894 | .9091 | .9344 | .9092 | .9383 | .8877 | 17.57 | 95.3 | .1038 |
+| OpenHands | .8352 | .9062 | .8518 | .9023 | .8546 | .7760 | 32.55 | 80.6 | .0454 |
+| OpenCode | .8244 | .9081 | .8536 | .8858 | .8577 | .7484 | 36.02 | 90.6 | .0781 |
+| Codex CLI | .7587 | .8915 | .8457 | .9025 | .8547 | .7657 | 33.40 | 100.0 | .0902 |
+| Claude Code | .8487 | .9078 | .8537 | .8977 | .8670 | .7659 | 32.42 | 78.9 | .0378 |
+
+Lower MAE, time and fees are preferable. For CLIP, the paired mean difference
+from Claude Code was .071 (95% interval [.047, .097]). The Text difference
+from OpenCode was .001 [-.048, .047]. Each interval uses 10,000 paired
+screen resamples within datasets, with percentile limits and seed 95020261217.
+These pointwise intervals exclude uncertainty from developing recovery rules.
+
+In `agent_rows.json`, key each task by `number` and `arm`. There are 300 initial
+rows and 13 updated outcomes. **An updated row includes all prior resource
+use. Replace the corresponding initial row when computing the final table.**
+Visual scores played no role in selecting a delivery.
+
+- Six Screen2Run tasks received format feedback and up to two retries. Two
+  invalid Android hierarchies were repaired by placing the Button and
+  LinearLayout as siblings under a FrameLayout. Cumulative use stayed within
+  the initial limits.
+- Two OpenCode and three Codex CLI tasks each received one extra run with
+  the same per-run limits and guidance to avoid repetition and truncation.
+- Fee estimates in CNY equal (0.02 x cached input tokens + uncached input
+  tokens + 4 x output tokens) / 1,000,000. Reported wall time includes
+  failed attempts and excludes offline scoring. The workflows ran in separate
+  batches. Fees exclude hardware, energy and subscriptions.
+
+### Error analysis and Image Filling
+
+These checks use original deliveries only. Each diagnostic below uses its own eligibility criteria.
+
+- **Text and placement.** Of 50 screens initially rendered by all five methods,
+  48 had eligible reference OCR lines. Count screens where at least 25% had
+  no fuzzy match. The guard matches normalized lines against concatenated text
+  or uses a line similarity of at least .8. OCR errors can affect this measure.
+  On ten ReDraw screens, 31 regions were eligible for one-to-one assignment.
+  A joint match requires the crop and its own receiving view to overlap the
+  same reference region at IoU >= .5.
+- **Location.** For each unique label, take the larger absolute center offset
+  after normalizing each axis by its own dimension. Use labels matched by all
+  five methods (138 on 37 screens). Average within screens, then across screens.
+  Columns ending in `_if` record offsets after Image Filling. Lost matches stay
+  in the denominator and receive no improvement credit.
+- **Whole module.** Compare each of 235 runnable agent outputs in `agent_rows.json`
+  with its processed counterpart in `image_filling.json`. CLIP rose on 176 outputs.
+  Average available agent changes within each screen to give all 60 screens
+  equal weight. CLIP rose on 52 screens. Mean changes were +.055 for CLIP
+  and +.088 for Position. Summed batch times divided by 235 give 21.5 seconds
+  per layout, including rendering, without further model calls.
+- **Geometry.** Subtract `restored_clip` from the corrected CLIP score. Only
+  traceable sizes and margins were restored, keeping the final tree, labels,
+  assets and bindings fixed. Mean differences were +.038 for 52 Screen2Run
+  layouts and +.037 for the agents. Geometry and whole-module effects overlap.
+  Intervention intervals use the same resampling procedure with seed 950.
+
+### Stage costs, thresholds and editability
+
+- **Stage costs.** The timing sample includes all 60 initial tasks, including
+  failures. All configurations keep Image Filling. The no-review estimate combines
+  recorded generation with separate processing of 54 S3 drafts. Six earlier
+  stops retain their costs. Original Table 6 quality differences use 600 screens.
+- **Thresholds.** The verifier evaluates fallback and node removal on 52
+  delivered layouts and the content guard on 50 with usable text. Fourteen
+  one-at-a-time changes measure sensitivity. The historical selection of
+  matching thresholds and any separate calibration sample remain undocumented.
+- **Editability.** Control counts use original human-study XML and a separate
+  study index. The example in `data/human_study/code/U794A/ours.xml` uses
+  `android:text` for the button and a drawable for the version label. The
+  masking audit uses 52 outputs and 587 OCR lines. Of these, 326 were
+  confirmed native, 46 depended on PNGs and 215 remained unclassified.
+  PNG masking was applied on 24 screens. The 18 short button edits measure
+  local changes under fixed bounds. They do not test application behavior.
